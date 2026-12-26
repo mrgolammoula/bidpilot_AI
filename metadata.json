@@ -1,0 +1,6 @@
+{
+  "name": "BidPilot AI",
+  "description": "AI-powered Grant and RFP Response Automation Platform. Transform complex opportunities into structured requirements, evidence-based proposals, and manageable submission workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
